@@ -1,1 +1,1 @@
-{"checkedAt":"2026-12-25T20:07:32.198Z","available":false,"errors":["https://api.warframe.com/cdn/worldState.php returned 403","https://raw.githubusercontent.com/calamity-inc/warframe-worldstate-history/senpai/worldState.json returned 503"]}
+{"checkedAt":"2026-12-25T23:54:54.263Z","available":false,"errors":["https://api.warframe.com/cdn/worldState.php returned 403","Missing or stale world state"]}
